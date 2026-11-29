@@ -1,4 +1,4 @@
-# Hylex Kibe
+﻿# Hylex Kibe
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
@@ -76,3 +76,12 @@ Released under the **Apache License 2.0**. See the `LICENSE` file for more infor
 ---
 
 Made for the Minecraft development community.
+## Compilação
+
+Use JDK 25 e execute `./gradlew build` (ou `gradlew.bat build` no Windows). O Gradle contém os módulos `nilex-api`, `nilex-bedwars`, `nilex-duels` e `nilex-lobbies`. O JAR de cada plugin é gerado em `build/libs` dentro do respectivo módulo.
+
+---
+
+## Build
+
+Use JDK 25 and run `./gradlew build` (or `gradlew.bat build` on Windows). Gradle includes `nilex-api`, `nilex-bedwars`, `nilex-duels` and `nilex-lobbies`. Each plugin JAR is generated in the module's `build/libs` directory.

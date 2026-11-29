@@ -1,0 +1,6 @@
+name: Nilex-Lobbies
+version: '${version}'
+authors:
+  - MaloneDeveloper
+main: dev.nilex.lobbies.LobbiesPlugin
+api-version: '1.21'

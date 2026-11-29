@@ -1,0 +1,6 @@
+name: Nilex-Bedwars
+version: '${version}'
+authors:
+  - MaloneDeveloper
+main: dev.nilex.bedwars.BedwarsPlugin
+api-version: '1.21'

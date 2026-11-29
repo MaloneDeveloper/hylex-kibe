@@ -1,0 +1,6 @@
+name: Nilex-Duels
+version: '${version}'
+authors:
+  - MaloneDeveloper
+main: dev.nilex.duels.DuelsPlugin
+api-version: '1.21'
